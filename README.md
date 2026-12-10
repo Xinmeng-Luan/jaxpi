@@ -1,3 +1,10 @@
+
+
+# PROMO: Physics-Informed Reduced-Order Multi-Scale Neural Operator for Friction-Induced Vibration in Strings
+
+This repository contains the implementation of the paper.
+
+
 # JAX-PI
 
 This repository is a comprehensive implementation of physics-informed neural networks (PINNs), seamlessly integrating several advanced network architectures, training algorithms from these papers 
